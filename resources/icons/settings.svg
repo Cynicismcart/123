@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <defs>
+    <!-- 渐变定义 -->
+    <linearGradient id="settingsGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8E8E93;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#636366;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#48484A;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="centerGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F2F2F7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D1D1D6;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#007AFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5856D6;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 阴影滤镜 -->
+    <filter id="gearShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" flood-color="#000000" flood-opacity="0.15" stdDeviation="1"/>
+    </filter>
+    
+    <!-- 内阴影滤镜 -->
+    <filter id="innerShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feOffset in="SourceAlpha" dx="0" dy="-0.5"/>
+      <feGaussianBlur stdDeviation="0.5"/>
+      <feComposite operator="over" in="SourceGraphic"/>
+    </filter>
+  </defs>
+  
+  <!-- 主齿轮 -->
+  <g transform="translate(12, 12)" filter="url(#gearShadow)">
+    <!-- 齿轮外轮廓 -->
+    <path d="M-9,0 L-9,-1.5 L-7.5,-2.5 L-7.5,-4.5 L-6,-6 L-4.5,-7.5 L-2.5,-7.5 L-1.5,-9 L0,-9 
+             L1.5,-9 L2.5,-7.5 L4.5,-7.5 L6,-6 L7.5,-4.5 L7.5,-2.5 L9,-1.5 L9,0 
+             L9,1.5 L7.5,2.5 L7.5,4.5 L6,6 L4.5,7.5 L2.5,7.5 L1.5,9 L0,9 
+             L-1.5,9 L-2.5,7.5 L-4.5,7.5 L-6,6 L-7.5,4.5 L-7.5,2.5 L-9,1.5 Z" 
+          fill="url(#settingsGradient)" stroke="none"/>
+    
+    <!-- 齿轮齿部细节 -->
+    <g fill="rgba(255,255,255,0.1)">
+      <!-- 顶部齿 -->
+      <rect x="-0.75" y="-9" width="1.5" height="1.5" rx="0.3"/>
+      <!-- 右上齿 -->
+      <rect x="6.36" y="-6.36" width="1.5" height="1.5" rx="0.3" transform="rotate(45)"/>
+      <!-- 右侧齿 -->
+      <rect x="7.5" y="-0.75" width="1.5" height="1.5" rx="0.3"/>
+      <!-- 右下齿 -->
+      <rect x="6.36" y="6.36" width="1.5" height="1.5" rx="0.3" transform="rotate(135)"/>
+      <!-- 底部齿 -->
+      <rect x="-0.75" y="7.5" width="1.5" height="1.5" rx="0.3"/>
+      <!-- 左下齿 -->
+      <rect x="-6.36" y="6.36" width="1.5" height="1.5" rx="0.3" transform="rotate(225)"/>
+      <!-- 左侧齿 -->
+      <rect x="-9" y="-0.75" width="1.5" height="1.5" rx="0.3"/>
+      <!-- 左上齿 -->
+      <rect x="-6.36" y="-6.36" width="1.5" height="1.5" rx="0.3" transform="rotate(315)"/>
+    </g>
+    
+    <!-- 内圆环 -->
+    <circle cx="0" cy="0" r="6" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+    
+    <!-- 中心圆 -->
+    <circle cx="0" cy="0" r="4" fill="url(#centerGradient)" filter="url(#innerShadow)"/>
+    
+    <!-- 中心孔 -->
+    <circle cx="0" cy="0" r="2" fill="url(#accentGradient)"/>
+    
+    <!-- 中心高光 -->
+    <circle cx="0" cy="0" r="1.5" fill="rgba(255,255,255,0.3)"/>
+    
+    <!-- 螺丝钉细节 -->
+    <g fill="rgba(0,0,0,0.2)">
+      <circle cx="-2.5" cy="-2.5" r="0.3"/>
+      <circle cx="2.5" cy="-2.5" r="0.3"/>
+      <circle cx="2.5" cy="2.5" r="0.3"/>
+      <circle cx="-2.5" cy="2.5" r="0.3"/>
+    </g>
+    
+    <!-- 螺丝钉高光 -->
+    <g fill="rgba(255,255,255,0.4)">
+      <circle cx="-2.5" cy="-2.5" r="0.15"/>
+      <circle cx="2.5" cy="-2.5" r="0.15"/>
+      <circle cx="2.5" cy="2.5" r="0.15"/>
+      <circle cx="-2.5" cy="2.5" r="0.15"/>
+    </g>
+    
+    <!-- 刻度线 -->
+    <g stroke="rgba(255,255,255,0.3)" stroke-width="0.5">
+      <line x1="0" y1="-3.5" x2="0" y2="-3"/>
+      <line x1="2.47" y1="-2.47" x2="2.12" y2="-2.12"/>
+      <line x1="3.5" y1="0" x2="3" y2="0"/>
+      <line x1="2.47" y1="2.47" x2="2.12" y2="2.12"/>
+      <line x1="0" y1="3.5" x2="0" y2="3"/>
+      <line x1="-2.47" y1="2.47" x2="-2.12" y2="2.12"/>
+      <line x1="-3.5" y1="0" x2="-3" y2="0"/>
+      <line x1="-2.47" y1="-2.47" x2="-2.12" y2="-2.12"/>
+    </g>
+  </g>
+  
+  <!-- 辅助齿轮 (右上角) -->
+  <g transform="translate(19, 5)" opacity="0.6">
+    <!-- 小齿轮轮廓 -->
+    <path d="M-2.5,0 L-2.5,-0.5 L-2,-1 L-2,-1.5 L-1.5,-2 L-1,-2 L-0.5,-2.5 L0,-2.5 
+             L0.5,-2.5 L1,-2 L1.5,-2 L2,-1.5 L2,-1 L2.5,-0.5 L2.5,0 
+             L2.5,0.5 L2,1 L2,1.5 L1.5,2 L1,2 L0.5,2.5 L0,2.5 
+             L-0.5,2.5 L-1,2 L-1.5,2 L-2,1.5 L-2,1 L-2.5,0.5 Z" 
+          fill="url(#settingsGradient)" stroke="none"/>
+    
+    <!-- 小齿轮中心 -->
+    <circle cx="0" cy="0" r="1.2" fill="url(#centerGradient)"/>
+    <circle cx="0" cy="0" r="0.6" fill="url(#accentGradient)"/>
+  </g>
+  
+  <!-- 设置指示器 (左下角) -->
+  <g transform="translate(4, 20)" opacity="0.4">
+    <!-- 滑块轨道 -->
+    <rect x="-1.5" y="-0.3" width="3" height="0.6" rx="0.3" 
+          fill="rgba(142,142,147,0.5)"/>
+    
+    <!-- 滑块按钮 -->
+    <circle cx="0.5" cy="0" r="0.5" fill="url(#accentGradient)"/>
+    <circle cx="0.5" cy="0" r="0.3" fill="rgba(255,255,255,0.8)"/>
+  </g>
+  
+  <!-- 状态指示灯 -->
+  <g transform="translate(20, 20)">
+    <circle cx="0" cy="0" r="1" fill="rgba(52,199,89,0.2)"/>
+    <circle cx="0" cy="0" r="0.5" fill="#34C759"/>
+    <circle cx="-0.2" cy="-0.2" r="0.2" fill="rgba(255,255,255,0.6)"/>
+  </g>
+</svg>

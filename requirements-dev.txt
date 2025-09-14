@@ -1,0 +1,462 @@
+# ===============================================
+# AI智能减脂监控系统 - 开发环境依赖配置
+# 文件位置: requirements-dev.txt
+#
+# 使用说明:
+# pip install -r requirements-dev.txt
+#
+# 包含内容:
+# - 生产环境所有依赖 (requirements.txt)
+# - 开发、测试、调试工具
+# - 代码质量检查工具
+# - 文档生成工具
+# - 打包和分发工具
+# ===============================================
+
+# 首先包含生产环境的所有依赖
+-r requirements.txt
+
+# ===============================================
+# 测试框架和工具
+# ===============================================
+
+# pytest - 现代化Python测试框架
+pytest==7.4.4
+# pytest-qt - PyQt应用程序测试插件
+pytest-qt==4.2.0
+# pytest-cov - 测试覆盖率插件
+pytest-cov==4.1.0
+# pytest-xdist - 并行测试执行
+pytest-xdist==3.5.0
+# pytest-mock - Mock对象测试插件
+pytest-mock==3.12.0
+# pytest-benchmark - 性能基准测试
+pytest-benchmark==4.0.0
+# pytest-asyncio - 异步测试支持
+pytest-asyncio==0.23.2
+# pytest-html - HTML测试报告生成
+pytest-html==4.1.1
+# pytest-json-report - JSON格式测试报告
+pytest-json-report==1.5.0
+# Coverage - 代码覆盖率分析
+coverage==7.3.3
+# Hypothesis - 基于属性的测试
+hypothesis==6.92.1
+# Factory-boy - 测试数据工厂
+factory-boy==3.3.0
+# Faker - 虚假数据生成
+Faker==21.0.0
+# Responses - HTTP请求Mock库
+responses==0.24.1
+# VCR.py - HTTP交互录制和回放
+vcrpy==5.1.0
+
+
+# ===============================================
+# 代码质量检查和Linting
+# ===============================================
+
+# Ruff - 极快的Python代码检查器和格式化器
+ruff==0.1.8
+# Black - 代码自动格式化工具
+black==23.12.0
+# isort - import语句排序工具
+isort==5.13.2
+# Mypy - 静态类型检查
+mypy==1.8.0
+# Pylint - 全面的代码分析工具
+pylint==3.0.3
+# Flake8 - 代码风格检查
+flake8==6.1.0
+# Bandit - 安全漏洞检查
+bandit==1.7.5
+# Safety - 依赖包安全检查
+safety==2.3.5
+# Vulture - 死代码检测
+vulture==2.10
+# McCabe - 代码复杂度检查
+mccabe==0.7.0
+# pep8-naming - PEP8命名约定检查
+pep8-naming==0.13.3
+# pycodestyle - PEP8风格检查
+pycodestyle==2.11.1
+# pyflakes - 语法错误检查
+pyflakes==3.1.0
+
+
+# ===============================================
+# 类型检查和类型注解
+# ===============================================
+
+# types-PyYAML - PyYAML的类型定义
+types-PyYAML==6.0.12.12
+# types-requests - requests的类型定义
+types-requests==2.31.0.10
+# types-Pillow - Pillow的类型定义
+types-Pillow==10.1.0.2
+# types-psutil - psutil的类型定义
+types-psutil==5.9.5.17
+# types-python-dateutil - python-dateutil的类型定义
+types-python-dateutil==2.8.19.14
+# typing-extensions - 类型注解扩展
+typing-extensions==4.9.0
+
+
+# ===============================================
+# 代码格式化和美化
+# ===============================================
+
+# autopep8 - 自动PEP8格式化
+autopep8==2.0.4
+# yapf - 代码格式化工具
+yapf==0.40.2
+# Blue - Black的替代品
+blue==0.9.1
+# unify - Unicode字符串格式统一
+unify==0.5
+
+
+# ===============================================
+# 文档生成和工具
+# ===============================================
+
+# Sphinx - 文档生成工具
+Sphinx==7.2.6
+# sphinx-rtd-theme - Read the Docs主题
+sphinx-rtd-theme==2.0.0
+# sphinx-autodoc-typehints - 自动类型提示文档
+sphinx-autodoc-typehints==1.25.2
+# myst-parser - Markdown支持
+myst-parser==2.0.0
+# sphinxcontrib-mermaid - Mermaid图表支持
+sphinxcontrib-mermaid==0.9.2
+# pdoc - 自动API文档生成
+pdoc==14.3.0
+# mkdocs - Markdown文档生成器
+mkdocs==1.5.3
+# mkdocs-material - Material Design主题
+mkdocs-material==9.4.14
+
+
+# ===============================================
+# 开发调试和分析工具
+# ===============================================
+
+# ipdb - 交互式调试器
+ipdb==0.13.13
+# pdb++ - 增强的Python调试器
+pdbpp==0.10.3
+# icecream - 调试打印工具
+icecream==2.1.3
+# Hunter - 代码追踪工具
+hunter==3.6.1
+# line-profiler - 行级性能分析
+line-profiler==4.1.1
+# py-spy - 生产环境性能分析
+py-spy==0.3.14
+# snakeviz - cProfile结果可视化
+snakeviz==2.2.0
+# pyflame - 火焰图性能分析
+# pyflame==1.6.7  # 注意：可能需要从源码编译
+# objgraph - 对象引用分析
+objgraph==3.6.0
+
+
+# ===============================================
+# Jupyter和交互式开发
+# ===============================================
+
+# Jupyter Notebook - 交互式开发环境
+jupyter==1.0.0
+# JupyterLab - 下一代Jupyter界面
+jupyterlab==4.0.9
+# ipython - 增强的Python解释器
+ipython==8.18.1
+# ipywidgets - Jupyter交互式控件
+ipywidgets==8.1.1
+# matplotlib在Jupyter中的支持
+ipympl==0.9.3
+# plotly在Jupyter中的支持
+plotly-jupyter==1.1.0
+
+
+# ===============================================
+# 打包和分发工具
+# ===============================================
+
+# PyInstaller - 将Python程序打包为可执行文件
+PyInstaller==6.3.0
+# cx-Freeze - 跨平台Python程序冻结
+cx-Freeze==6.15.10
+# setuptools - 包构建工具
+setuptools==69.0.2
+# wheel - Python包的二进制分发格式
+wheel==0.42.0
+# twine - PyPI包上传工具
+twine==4.0.2
+# build - PEP 517兼容的构建工具
+build==1.0.3
+# flit - 简单的包发布工具
+flit==3.9.0
+# poetry - 现代Python依赖和包管理
+# poetry==1.7.1  # 注意：通常全局安装
+
+
+# ===============================================
+# Git和版本控制工具
+# ===============================================
+
+# pre-commit - Git预提交钩子管理
+pre-commit==3.6.0
+# gitpython - Git仓库操作
+GitPython==3.1.40
+# gitdb - Git数据库操作
+gitdb==4.0.11
+
+
+# ===============================================
+# 环境和依赖管理
+# ===============================================
+
+# pip-tools - pip依赖管理工具
+pip-tools==7.3.0
+# pipdeptree - 依赖树可视化
+pipdeptree==2.13.2
+# pipenv - 高级pip工作流
+pipenv==2023.11.15
+# virtualenv - 虚拟环境创建
+virtualenv==20.25.0
+# conda - 科学计算包管理 (如果使用conda)
+# conda==23.11.0  # 注意：通常单独安装
+
+
+# ===============================================
+# 代码生成和模板工具
+# ===============================================
+
+# cookiecutter - 项目模板生成器
+cookiecutter==2.5.0
+# Jinja2-cli - 命令行Jinja2模板渲染
+jinja2-cli==0.8.2
+
+
+# ===============================================
+# 数据库开发工具
+# ===============================================
+
+# sqlite-utils - SQLite数据库工具
+sqlite-utils==3.35.2
+# sqlparse - SQL解析器
+sqlparse==0.4.4
+# SQLAlchemy-Utils - SQLAlchemy实用工具
+SQLAlchemy-Utils==0.41.1
+
+
+# ===============================================
+# 网络和API开发工具
+# ===============================================
+
+# httpie - 命令行HTTP客户端
+httpie==3.2.2
+# requests-mock - requests库的Mock工具
+requests-mock==1.11.0
+
+
+# ===============================================
+# 配置和设置工具
+# ===============================================
+
+# python-decouple - 配置和环境变量管理
+python-decouple==3.8
+# dynaconf - 动态配置管理
+dynaconf==3.2.4
+
+
+# ===============================================
+# 任务调度和自动化
+# ===============================================
+
+# invoke - 任务执行工具
+invoke==2.2.0
+# fabric - 远程执行和部署工具
+fabric==3.2.2
+# doit - 自动化任务工具
+doit==0.36.0
+
+
+# ===============================================
+# 监控和日志分析
+# ===============================================
+
+# watchdog - 文件系统事件监控
+watchdog==3.0.0
+# structlog - 结构化日志记录
+structlog==23.2.0
+
+
+# ===============================================
+# AI/ML开发专用工具
+# ===============================================
+
+# tensorboard - TensorFlow可视化工具
+tensorboard==2.15.1
+# wandb - 机器学习实验跟踪
+wandb==0.16.1
+# mlflow - 机器学习生命周期管理
+mlflow==2.8.1
+# sacred - 实验配置和管理
+sacred==0.8.4
+# omegaconf - 层次化配置管理
+omegaconf==2.3.0
+
+
+# ===============================================
+# 图像和媒体处理开发工具
+# ===============================================
+
+# imageio - 图像I/O库
+imageio==2.33.1
+# opencv-python - 计算机视觉库
+opencv-python==4.8.1.78
+
+
+# ===============================================
+# 数据科学开发工具
+# ===============================================
+
+# jupyter-contrib-nbextensions - Jupyter扩展
+jupyter-contrib-nbextensions==0.7.0
+# nbconvert - Notebook转换工具
+nbconvert==7.12.0
+# papermill - Notebook参数化执行
+papermill==2.4.0
+
+
+# ===============================================
+# IDE和编辑器支持
+# ===============================================
+
+# python-lsp-server - Language Server Protocol实现
+python-lsp-server==1.9.0
+# pylsp-mypy - MyPy LSP插件
+pylsp-mypy==0.6.8
+# rope - Python重构工具
+rope==1.11.0
+
+
+# ===============================================
+# 性能和内存分析专用工具
+# ===============================================
+
+# memray - 内存分析器
+memray==1.11.0
+# scalene - 高性能CPU、GPU和内存分析器
+scalene==1.5.26
+# py-heat - 代码热力图生成
+py-heat==0.0.6
+
+
+# ===============================================
+# 国际化和本地化开发工具
+# ===============================================
+
+# babel - 国际化工具集
+Babel==2.14.0
+# polib - PO文件处理
+polib==1.2.0
+
+
+# ===============================================
+# 安全开发工具
+# ===============================================
+
+# semgrep - 静态分析安全工具
+semgrep==1.52.0
+# pip-audit - pip包安全审计
+pip-audit==2.6.2
+
+
+# ===============================================
+# 辅助开发工具
+# ===============================================
+
+# click-completion - Click命令行自动补全
+click-completion==0.5.2
+# rich-click - 增强的Click界面
+rich-click==1.7.1
+# questionary - 交互式命令行提示
+questionary==2.0.1
+
+
+# ===============================================
+# 版本信息
+# ===============================================
+
+# 文件版本: 1.0.0
+# 更新日期: 2025-01-15
+# 开发依赖包数量: 100+
+# 预计额外安装大小: ~1.5GB
+
+# ===============================================
+# 开发环境设置指南
+# ===============================================
+
+# 1. 安装开发依赖:
+#    pip install -r requirements-dev.txt
+
+# 2. 设置pre-commit钩子:
+#    pre-commit install
+
+# 3. 运行代码质量检查:
+#    ruff check .
+#    black --check .
+#    mypy src/
+
+# 4. 运行测试:
+#    pytest tests/ --cov=src/
+
+# 5. 生成文档:
+#    sphinx-build -b html docs/ docs/_build/
+
+# 6. 构建包:
+#    python -m build
+
+# ===============================================
+# 开发工作流建议
+# ===============================================
+
+# 每日开发流程:
+# 1. git pull origin main
+# 2. pytest tests/ -v
+# 3. 编写代码和测试
+# 4. ruff check . && black . && isort .
+# 5. pytest tests/ --cov=src/
+# 6. git add . && git commit -m "描述"
+# 7. git push origin feature-branch
+
+# 发布前检查:
+# 1. safety check
+# 2. bandit -r src/
+# 3. pytest tests/ --cov=src/ --cov-report=html
+# 4. sphinx-build -b html docs/ docs/_build/
+# 5. python -m build
+# 6. twine check dist/*
+
+# ===============================================
+# 故障排除
+# ===============================================
+
+# 如果PyInstaller打包失败:
+# 1. 检查隐藏导入: --hidden-import modulename
+# 2. 添加数据文件: --add-data "src;dst"
+# 3. 检查路径分隔符问题
+
+# 如果测试失败:
+# 1. 检查QApplication实例冲突
+# 2. 使用pytest-qt的qtbot fixture
+# 3. 清理测试数据和临时文件
+
+# 如果类型检查报错:
+# 1. 添加类型注解: from typing import ...
+# 2. 使用类型忽略注释: # type: ignore
+# 3. 安装相应的types-*包

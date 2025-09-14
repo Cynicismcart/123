@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <defs>
+    <!-- 渐变定义 -->
+    <linearGradient id="analyticsGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#007AFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#34C759;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="chartGradient" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#007AFF;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#007AFF;stop-opacity:0.8" />
+    </linearGradient>
+    
+    <!-- 阴影滤镜 -->
+    <filter id="dropShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" flood-color="#000000" flood-opacity="0.1" stdDeviation="0.5"/>
+    </filter>
+  </defs>
+  
+  <!-- 图表背景框 -->
+  <rect x="2" y="3" width="20" height="18" rx="3" ry="3" 
+        fill="none" stroke="url(#analyticsGradient)" stroke-width="1.5" 
+        filter="url(#dropShadow)"/>
+  
+  <!-- Y轴刻度线 -->
+  <g stroke="#8E8E93" stroke-width="0.5" opacity="0.6">
+    <line x1="4" y1="6" x2="20" y2="6"/>
+    <line x1="4" y1="9" x2="20" y2="9"/>
+    <line x1="4" y1="12" x2="20" y2="12"/>
+    <line x1="4" y1="15" x2="20" y2="15"/>
+    <line x1="4" y1="18" x2="20" y2="18"/>
+  </g>
+  
+  <!-- 柱状图数据 -->
+  <g fill="url(#chartGradient)">
+    <!-- 第一根柱子 -->
+    <rect x="5" y="14" width="2.5" height="4" rx="0.5" ry="0.5"/>
+    
+    <!-- 第二根柱子 -->
+    <rect x="8.5" y="10" width="2.5" height="8" rx="0.5" ry="0.5"/>
+    
+    <!-- 第三根柱子 -->
+    <rect x="12" y="7" width="2.5" height="11" rx="0.5" ry="0.5"/>
+    
+    <!-- 第四根柱子 -->
+    <rect x="15.5" y="12" width="2.5" height="6" rx="0.5" ry="0.5"/>
+  </g>
+  
+  <!-- 趋势线 -->
+  <path d="M 6.25 16 Q 9.75 13 13.25 10 Q 16.75 11 17 14" 
+        fill="none" stroke="#FF3B30" stroke-width="2" 
+        stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+  
+  <!-- 数据点 -->
+  <g fill="#FF3B30">
+    <circle cx="6.25" cy="16" r="1.5" opacity="0.9"/>
+    <circle cx="9.75" cy="12" r="1.5" opacity="0.9"/>
+    <circle cx="13.25" cy="9" r="1.5" opacity="0.9"/>
+    <circle cx="17" cy="13" r="1.5" opacity="0.9"/>
+  </g>
+  
+  <!-- 数据点高亮 -->
+  <g fill="#FFFFFF">
+    <circle cx="6.25" cy="16" r="0.5"/>
+    <circle cx="9.75" cy="12" r="0.5"/>
+    <circle cx="13.25" cy="9" r="0.5"/>
+    <circle cx="17" cy="13" r="0.5"/>
+  </g>
+  
+  <!-- 增长箭头指示器 -->
+  <g transform="translate(18, 5)" fill="#34C759">
+    <path d="M -1 1 L 1 -1 L 1 0 L 2 0 L 2 2 L 1 2 L 1 1 Z" stroke="none"/>
+  </g>
+  
+  <!-- 百分比标签 -->
+  <text x="19" y="4" font-family="SF Pro Display, -apple-system, sans-serif" 
+        font-size="3" font-weight="600" fill="#34C759" text-anchor="middle">
+    +15%
+  </text>
+</svg>
